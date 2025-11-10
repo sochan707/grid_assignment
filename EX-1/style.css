@@ -1,0 +1,49 @@
+/* Styling only */
+body {
+  margin: 0;
+}
+
+.wrapper {
+  background-color: #333333;
+  color: #444;
+  padding: 20px;
+  display: grid;
+  height: 90vh;
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.item {
+  background-color: #3092d7;
+  color: #fff;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  font-size: 3em;
+}
+
+/* Layouting only  (your work)*/
+.a{
+  grid-column: 1/5;
+}
+
+.b{
+  grid-row: 2/4;
+}
+
+.c{
+  grid-area: 2/2/3/3;
+}
+
+.d{
+  grid-area: 2/3/3/4;
+}
+
+.e{
+  grid-area: 3/2/4/4;
+}
+ 
+.f{
+  grid-area: 4/1/5/5;
+}
+ 
